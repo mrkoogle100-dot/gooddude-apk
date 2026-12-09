@@ -1,5 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <style name="Theme.AnniePlayer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/spotify_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/annie_light_surface_elevated</item>
+        <item name="colorOnPrimaryContainer">@color/annie_light_text_primary</item>
+        <item name="colorSecondary">@color/spotify_green</item>
+        <item name="colorTertiary">@color/spotify_green_dark</item>
+        <item name="android:colorBackground">@color/annie_light_bg</item>
+        <item name="colorSurface">@color/annie_light_surface</item>
+        <item name="colorSurfaceVariant">@color/annie_light_surface_elevated</item>
+        <item name="colorOnSurface">@color/annie_light_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/annie_light_text_secondary</item>
+        <item name="colorOutline">@color/annie_light_outline</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+    </style>
 
-    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar" />
+    <style name="Theme.AnniePlayer.Splash" parent="Theme.AnniePlayer">
+        <item name="android:windowBackground">@drawable/bg_splash_screen</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Widget.AnniePlayer.TabLabel" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="Widget.AnniePlayer.SectionTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/space_grotesk</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
 </resources>

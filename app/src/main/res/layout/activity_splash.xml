@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/splash_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_screen">
+
+    <View
+        android:id="@+id/splash_glow_outer"
+        android:layout_width="230dp"
+        android:layout_height="230dp"
+        android:alpha="0.5"
+        android:background="@drawable/bg_splash_ring"
+        app:layout_constraintBottom_toBottomOf="@id/splash_logo_card"
+        app:layout_constraintEnd_toEndOf="@id/splash_logo_card"
+        app:layout_constraintStart_toStartOf="@id/splash_logo_card"
+        app:layout_constraintTop_toTopOf="@id/splash_logo_card" />
+
+    <View
+        android:id="@+id/splash_glow_inner"
+        android:layout_width="168dp"
+        android:layout_height="168dp"
+        android:alpha="0.75"
+        android:background="@drawable/bg_splash_ring"
+        app:layout_constraintBottom_toBottomOf="@id/splash_logo_card"
+        app:layout_constraintEnd_toEndOf="@id/splash_logo_card"
+        app:layout_constraintStart_toStartOf="@id/splash_logo_card"
+        app:layout_constraintTop_toTopOf="@id/splash_logo_card" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/splash_logo_card"
+        android:layout_width="116dp"
+        android:layout_height="116dp"
+        app:cardBackgroundColor="#121212"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="16dp"
+        app:strokeColor="#441ED760"
+        app:strokeWidth="1.5dp"
+        app:layout_constraintBottom_toTopOf="@id/splash_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed">
+
+        <ImageView
+            android:id="@+id/splash_logo_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/cd_annie_logo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_annieplayer_logo" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:id="@+id/splash_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/space_grotesk"
+        android:letterSpacing="-0.02"
+        android:text="@string/app_name"
+        android:textColor="@color/white"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/splash_tagline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/splash_logo_card" />
+
+    <TextView
+        android:id="@+id/splash_tagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:fontFamily="@font/plus_jakarta_sans"
+        android:text="@string/tagline"
+        android:textColor="#B3B3B3"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toTopOf="@id/splash_visualizer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/splash_title" />
+
+    <com.example.ui.view.AudioVisualizerView
+        android:id="@+id/splash_visualizer"
+        android:layout_width="160dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/splash_tagline" />
+
+    <TextView
+        android:id="@+id/splash_version"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="34dp"
+        android:fontFamily="@font/jetbrains_mono"
+        android:text="@string/version_label"
+        android:textColor="#77B3B3B3"
+        android:textSize="11sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

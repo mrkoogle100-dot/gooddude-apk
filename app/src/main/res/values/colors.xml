@@ -1,10 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
+    <!-- Spotify-inspired Obsidian & Emerald Palette -->
+    <color name="annie_bg_primary">#121212</color>
+    <color name="annie_bg_surface">#181818</color>
+    <color name="annie_bg_surface_elevated">#242424</color>
+    <color name="annie_violet">#1ED760</color>
+    <color name="annie_violet_deep">#1DB954</color>
+    <color name="annie_cyan">#1ED760</color>
+    <color name="annie_magenta">#1ED760</color>
+    <color name="annie_text_primary">#FFFFFF</color>
+    <color name="annie_text_secondary">#B3B3B3</color>
+    <color name="annie_outline">#282828</color>
+    <color name="annie_error">#F15E6C</color>
+
+    <color name="spotify_green">#1ED760</color>
+    <color name="spotify_green_dark">#1DB954</color>
+    <color name="spotify_surface_pill">#2A2A2A</color>
+    <color name="spotify_surface_card">#1F1F1F</color>
+    <color name="spotify_black">#080808</color>
+    <color name="spotify_muted_icon">#A7A7A7</color>
+
+    <color name="annie_light_bg">#FFFFFF</color>
+    <color name="annie_light_surface">#F2F2F2</color>
+    <color name="annie_light_surface_elevated">#E8E8E8</color>
+    <color name="annie_light_text_primary">#121212</color>
+    <color name="annie_light_text_secondary">#5E5E5E</color>
+    <color name="annie_light_outline">#E0E0E0</color>
+
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>

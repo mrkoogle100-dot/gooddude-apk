@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1E1E1E"
+    android:orientation="vertical"
+    android:paddingBottom="18dp">
+
+    <View
+        android:layout_width="36dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_drag_handle" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/sheet_song_art"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:contentDescription="@string/cd_artwork"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_default_album_art"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.ExtraSmall" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/sheet_song_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="@font/plus_jakarta_sans"
+                android:maxLines="1"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/sheet_song_artist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/annie_text_secondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#282828" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_play_next"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Play Next"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_play_arrow"
+        app:iconTint="@color/annie_text_secondary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_add_queue"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Add to Queue"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_queue_music"
+        app:iconTint="@color/annie_text_secondary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_add_playlist"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Add to Playlist"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_playlist_add"
+        app:iconTint="@color/annie_text_secondary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_go_album"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Go to Album"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_album"
+        app:iconTint="@color/annie_text_secondary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_go_artist"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Go to Artist"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_person"
+        app:iconTint="@color/annie_text_secondary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_edit_tags"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Edit Track Details"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_edit"
+        app:iconTint="@color/annie_text_secondary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_share"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Share"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_share"
+        app:iconTint="@color/annie_text_secondary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_ringtone"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Set as Ringtone"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_ringtone"
+        app:iconTint="@color/annie_text_secondary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_info"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Song Credits &amp; Audio Info"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_info"
+        app:iconTint="@color/annie_text_secondary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/opt_delete"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="18dp"
+        android:text="Delete From Device"
+        android:textColor="@color/annie_error"
+        app:icon="@drawable/ic_delete"
+        app:iconTint="@color/annie_error" />
+</LinearLayout>

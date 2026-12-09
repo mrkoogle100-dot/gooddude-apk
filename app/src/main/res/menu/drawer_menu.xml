@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group_discovery" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_drawer_search"
+            android:icon="@drawable/ic_search"
+            android:title="@string/menu_search" />
+        <item
+            android:id="@+id/nav_drawer_genres"
+            android:icon="@drawable/ic_category"
+            android:title="@string/menu_genres" />
+        <item
+            android:id="@+id/nav_drawer_favorites"
+            android:icon="@drawable/ic_favorite"
+            android:title="@string/menu_favorites" />
+        <item
+            android:id="@+id/nav_drawer_recent_played"
+            android:icon="@drawable/ic_history"
+            android:title="@string/menu_recent_played" />
+        <item
+            android:id="@+id/nav_drawer_recent_added"
+            android:icon="@drawable/ic_add"
+            android:title="@string/menu_recent_added" />
+        <item
+            android:id="@+id/nav_drawer_most_played"
+            android:icon="@drawable/ic_trending_up"
+            android:title="@string/menu_most_played" />
+    </group>
+
+    <group android:id="@+id/group_audio_tools" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_drawer_queue"
+            android:icon="@drawable/ic_queue_music"
+            android:title="@string/menu_queue" />
+        <item
+            android:id="@+id/nav_drawer_equalizer"
+            android:icon="@drawable/ic_equalizer"
+            android:title="@string/menu_equalizer" />
+        <item
+            android:id="@+id/nav_drawer_duplicates"
+            android:icon="@drawable/ic_content_copy"
+            android:title="@string/menu_duplicates" />
+    </group>
+
+    <group android:id="@+id/group_app" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_drawer_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/menu_settings" />
+        <item
+            android:id="@+id/nav_drawer_about"
+            android:icon="@drawable/ic_info"
+            android:title="@string/menu_about" />
+    </group>
+</menu>

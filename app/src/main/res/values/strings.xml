@@ -1,3 +1,50 @@
 <resources>
-    <string name="app_name">PulseWave</string>
+    <string name="app_name">AnniePlayer</string>
+    <string name="tagline">Pure Studio Audio. Offline Forever.</string>
+    <string name="version_label">Version 2.0.0</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_songs">Songs</string>
+    <string name="tab_albums">Albums</string>
+    <string name="tab_artists">Artists</string>
+    <string name="tab_playlists">Playlists</string>
+    <string name="tab_folders">Folders</string>
+
+    <string name="menu_search">Search Library</string>
+    <string name="menu_genres">Genres</string>
+    <string name="menu_favorites">Favorites</string>
+    <string name="menu_recent_played">Recently Played &amp; History</string>
+    <string name="menu_recent_added">Recently Added</string>
+    <string name="menu_most_played">Most Played</string>
+    <string name="menu_queue">Playing Queue</string>
+    <string name="menu_equalizer">Audio Equalizer</string>
+    <string name="menu_duplicates">Duplicate Detector</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About AnniePlayer</string>
+
+    <string name="cd_open_drawer">Open navigation menu</string>
+    <string name="cd_search">Search music</string>
+    <string name="cd_rescan">Scan device audio</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_shuffle">Toggle shuffle</string>
+    <string name="cd_repeat">Cycle repeat mode</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_more_options">Track options</string>
+    <string name="cd_artwork">Album artwork</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_equalizer">Open equalizer</string>
+    <string name="cd_lyrics">Open synced lyrics</string>
+    <string name="cd_queue">Open playing queue</string>
+    <string name="cd_sleep_timer">Sleep timer</string>
+    <string name="cd_annie_logo">AnniePlayer Logo</string>
+
+    <string name="permission_title">Unlock Your Local Music</string>
+    <string name="permission_body">AnniePlayer reads audio files stored on your device 100% offline. Grant audio storage access to scan songs, albums, artists, and embedded lyrics.</string>
+    <string name="grant_permission">Allow Audio Access</string>
+    <string name="empty_library_title">No Tracks Found Yet</string>
+    <string name="empty_library_body">Add MP3, FLAC, WAV, AAC, OGG, or M4A audio files to your phone and tap Scan Library.</string>
+    <string name="scan_library">Scan Library</string>
 </resources>

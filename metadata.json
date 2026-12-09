@@ -1,6 +1,6 @@
 {
-  "name": "PulseWave",
-  "description": "Offline Android music player with Media3 playback, built-in equalizer, synchronized lyrics, duplicate detector, and customizable Material 3 themes.",
+  "name": "AnniePlayer",
+  "description": "AnniePlayer: Premium Native Java & Material 3 offline Android music player with Media3 playback, 5-band equalizer, synced lyrics, duplicate detector, and dynamic themes.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

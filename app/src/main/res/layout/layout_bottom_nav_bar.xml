@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottom_nav_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_nav_gradient"
+    android:elevation="0dp"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/bottom_nav_divider"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp">
+
+        <LinearLayout
+            android:id="@+id/tab_home"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="48dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/tab_home_pill"
+                android:layout_width="32dp"
+                android:layout_height="26dp">
+
+                <ImageView
+                    android:id="@+id/tab_home_icon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/tab_home"
+                    android:src="@drawable/ic_home"
+                    app:tint="@color/white" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tab_home_label"
+                style="@style/Widget.AnniePlayer.TabLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/tab_home"
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tab_songs"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="48dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/tab_songs_pill"
+                android:layout_width="32dp"
+                android:layout_height="26dp">
+
+                <ImageView
+                    android:id="@+id/tab_songs_icon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/tab_songs"
+                    android:src="@drawable/ic_music_note"
+                    app:tint="@color/spotify_muted_icon" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tab_songs_label"
+                style="@style/Widget.AnniePlayer.TabLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/tab_songs"
+                android:textColor="@color/spotify_muted_icon" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tab_albums"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="48dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/tab_albums_pill"
+                android:layout_width="32dp"
+                android:layout_height="26dp">
+
+                <ImageView
+                    android:id="@+id/tab_albums_icon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/tab_albums"
+                    android:src="@drawable/ic_album"
+                    app:tint="@color/spotify_muted_icon" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tab_albums_label"
+                style="@style/Widget.AnniePlayer.TabLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/tab_albums"
+                android:textColor="@color/spotify_muted_icon" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tab_artists"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="48dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/tab_artists_pill"
+                android:layout_width="32dp"
+                android:layout_height="26dp">
+
+                <ImageView
+                    android:id="@+id/tab_artists_icon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/tab_artists"
+                    android:src="@drawable/ic_person"
+                    app:tint="@color/spotify_muted_icon" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tab_artists_label"
+                style="@style/Widget.AnniePlayer.TabLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/tab_artists"
+                android:textColor="@color/spotify_muted_icon" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tab_playlists"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="48dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/tab_playlists_pill"
+                android:layout_width="32dp"
+                android:layout_height="26dp">
+
+                <ImageView
+                    android:id="@+id/tab_playlists_icon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/tab_playlists"
+                    android:src="@drawable/ic_playlist_play"
+                    app:tint="@color/spotify_muted_icon" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tab_playlists_label"
+                style="@style/Widget.AnniePlayer.TabLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/tab_playlists"
+                android:textColor="@color/spotify_muted_icon" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tab_folders"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="48dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/tab_folders_pill"
+                android:layout_width="32dp"
+                android:layout_height="26dp">
+
+                <ImageView
+                    android:id="@+id/tab_folders_icon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/tab_folders"
+                    android:src="@drawable/ic_folder"
+                    app:tint="@color/spotify_muted_icon" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tab_folders_label"
+                style="@style/Widget.AnniePlayer.TabLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/tab_folders"
+                android:textColor="@color/spotify_muted_icon" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

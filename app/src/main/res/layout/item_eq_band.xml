@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <TextView
+        android:id="@+id/eq_band_freq"
+        android:layout_width="56dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/jetbrains_mono"
+        android:text="60 Hz"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/eq_band_slider"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:value="0"
+        android:valueFrom="-1500"
+        android:valueTo="1500"
+        app:labelBehavior="gone"
+        app:thumbColor="@color/white"
+        app:trackColorActive="@color/spotify_green"
+        app:trackColorInactive="#33FFFFFF" />
+
+    <TextView
+        android:id="@+id/eq_band_db"
+        android:layout_width="56dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/jetbrains_mono"
+        android:gravity="end"
+        android:text="0 dB"
+        android:textColor="@color/spotify_green"
+        android:textSize="12sp" />
+</LinearLayout>
